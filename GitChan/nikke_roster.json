@@ -1654,5 +1654,21 @@
   "ult_cd": 40,
   "ult_cd_pve": 40,
   "cdr": false
+ },
+ {
+  "name_code": 5189,
+  "name": "Bready: Santa Stollen",
+  "burst_stage": 2,
+  "ult_cd": 20,
+  "ult_cd_pve": 20,
+  "cdr": false
+ },
+ {
+  "name_code": 5190,
+  "name": "Quiry: Blind Rudolph",
+  "burst_stage": 3,
+  "ult_cd": 40,
+  "ult_cd_pve": 40,
+  "cdr": false
  }
 ]
