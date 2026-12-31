@@ -1670,5 +1670,13 @@
   "ult_cd": 40,
   "ult_cd_pve": 40,
   "cdr": false
+ },
+ {
+  "name_code": 5191,
+  "name": "Dorothy: Goddess",
+  "burst_stage": 2,
+  "ult_cd": 20,
+  "ult_cd_pve": 20,
+  "cdr": false
  }
 ]
